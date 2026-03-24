@@ -1,3 +1,7 @@
+## 📊 Project Preview
+
+![Dashboard](images/monthly_trend.png)
+
 # 📊 E-commerce Data Pipeline (GCP + BigQuery)
 
 This project demonstrates an end-to-end data pipeline built using Google Cloud Platform (GCP) and BigQuery to process and analyze e-commerce data.
@@ -75,20 +79,20 @@ This analysis shows that the United Kingdom dominates total revenue, significant
 
 📦 Top Products by Revenue
 
-![Revenue by Country](images/top_products.png)
+![Top Products](images/top_products.png)
 
 
 A small group of products generates a large share of total revenue. Items like decorative and seasonal products appear frequently, indicating strong demand for specific categories.
 
 📈 Monthly Revenue Trend
 
-![Revenue by Country](images/monthly_trend.png)
+![Monthly Trend](images/monthly_trend.png)
 
 Revenue shows a clear upward trend over time, with significant peaks in the final months of the year. This suggests strong seasonality, likely driven by holiday shopping periods.
 
 👑 Top Customers
 
-![Revenue by Country](images/top_customer.png)
+![Top Customer](images/top_customers.png)
 
 A small number of customers are responsible for a disproportionately large share of total revenue. This highlights the importance of customer retention and high-value customer targeting.
 
