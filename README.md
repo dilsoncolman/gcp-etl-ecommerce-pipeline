@@ -1,6 +1,6 @@
 ## 📊 Project Preview
 
-![Dashboard](images/monthly_trend.png)
+![Preview](images/monthly_trend.png)
 
 # 📊 E-commerce Data Pipeline (GCP + BigQuery)
 
@@ -68,6 +68,13 @@ WHERE CustomerID IS NOT NULL
   AND UnitPrice > 0;
 
   ```
+
+## 🧹 Data Quality Handling
+
+- Removed null CustomerIDs  
+- Filtered negative quantities (returns)  
+- Removed invalid prices  
+
 
 📊 Analysis
 🌍 Revenue by Country
